@@ -72,7 +72,7 @@ export default function Footer() {
               <li><Link href="/contact" className="text-slate-400 hover:text-white text-sm transition-colors">Contact Us</Link></li>
               <li><a href="https://support.my-voip.com/support/sp-home" className="text-slate-400 hover:text-white text-sm transition-colors">Support Portal</a></li>
               <li><a href="https://login.myvoip.co/portal/" className="text-slate-400 hover:text-white text-sm transition-colors">Customer Portal</a></li>
-              <li><a href="https://faxing.myvoip.co/signin" className="text-slate-400 hover:text-white text-sm transition-colors">Fax Portal</a></li>
+              <li><a href="https://faxing.my-voip.com" className="text-slate-400 hover:text-white text-sm transition-colors">Fax Portal</a></li>
               <li><Link href="/contact" className="text-slate-400 hover:text-white text-sm transition-colors">Referral Program</Link></li>
               <li><Link href="/privacy-policy" className="text-slate-400 hover:text-white text-sm transition-colors">Privacy Policy</Link></li>
               <li><Link href="/terms-of-services" className="text-slate-400 hover:text-white text-sm transition-colors">Terms of Service</Link></li>

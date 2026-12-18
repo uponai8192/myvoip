@@ -14,7 +14,7 @@ const chevron = (
 
 const portalsLinks = [
   { label: 'Customer Portal', href: 'https://login.myvoip.co/portal/', external: true },
-  { label: 'Fax Portal', href: 'https://faxing.myvoip.co/signin', external: true },
+  { label: 'Fax Portal', href: 'https://faxing.my-voip.com', external: true },
   { label: 'Support Portal', href: 'https://support.my-voip.com/support/sp-home', external: true },
   { label: 'Referral Sign-Up', href: '/contact', external: false },
 ];
